@@ -1,12 +1,10 @@
-- 👋 Hi, I’m @Cot5cot
-- 👀 I’m interested in ...
-- 🌱 I’m currently learning ...
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+### Hi, I am Ak Cot 👋
 
-<!---
-Cot5cot/Cot5cot is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Community Specialist & QA Tester — based in Palembang, Indonesia.
+
+- 💬 Community Moderator & Customer Support — Telegram & Discord
+- 🔍 Web3 QA Tester — testnets, bug reports, and early product feedback
+- 🌱 Currently learning: GitHub workflows, AI agents, and on-chain testing
+- 📫 Reach me: [Website](https://cot5cot.github.io/) · [X](https://x.com/Cot5Cot) · [Telegram](https://t.me/ZezenCrypto) · [LinkedIn](https://www.linkedin.com/in/randy-a-syahril-5642a0428)
+
+> Do not put off until tomorrow what can be done today.
